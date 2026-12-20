@@ -239,6 +239,7 @@ graph TB
 - **[Just](https://github.com/casey/just)** - 命令运行器，类似 Make 但更简单
 - **[Zod](https://zod.dev/)** - TypeScript 优先的模式验证库
 - **[tRPC](https://trpc.io/)** - 端到端类型安全的 API，无需代码生成
+- **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 🗺️ Recommended Stack Combos
 
